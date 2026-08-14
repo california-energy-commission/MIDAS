@@ -19,7 +19,7 @@ MIDAS is accessible through a public API at <https://midasapi.energy.ca.gov> in 
 > [!IMPORTANT]
 > Please do not include an explicit `:443` port in the Host header when calling the MIDAS API (e.g., use `midasapi.energy.ca.gov`, not `midasapi.energy.ca.gov:443`). AWS App Runner's proxy does not accept the explicit port on the Host header and will return an HTTP 404 if it's present.
 
-MIDAS was developed to support the CEC's [Load Management Standards](https://www.energy.ca.gov/programs-and-topics/topics/load-flexibility/load-management-standards). The full text of the standards is available from [Westlaw](https://govt.westlaw.com/calregs/Browse/Home/California/CaliforniaCodeofRegulations?guid=ID6B950105CCE11EC9220000D3A7C4BC3).
+MIDAS was developed to support load flexibility in California. The CEC is working toward increased load flexibility through the [Load Management Standards](https://www.energy.ca.gov/programs-and-topics/topics/load-flexibility/load-management-standards) and [Flexible Demand Appliance Standards](https://www.energy.ca.gov/proceedings/active-proceedings/flexible-demand-appliances). The full text of the load management standards is available from [Westlaw](https://govt.westlaw.com/calregs/Browse/Home/California/CaliforniaCodeofRegulations?guid=ID6B950105CCE11EC9220000D3A7C4BC3).
 
 ### Who Uses MIDAS?
 
