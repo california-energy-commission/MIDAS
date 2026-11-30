@@ -228,7 +228,7 @@ On success, the API returns **HTTP 202 Accepted** (not 200) with a `jobID`:
 
 ### Upload Rules
 
-- Accepted intervals: `1 hour`, `15 minutes`, `5 minutes` only. All intervals for a unit must have the same duration.
+- Accepted intervals: `1 hour`, `30 minutes`, `15 minutes`, `5 minutes` only. All intervals for a unit must have the same duration.
 - Interval assigned on first upload for a RIN — cannot change.
 - All units in a single upload must have the same number of data points and the same interval.
 - Missing values within a unit must be filled with zeros to maintain alignment.
