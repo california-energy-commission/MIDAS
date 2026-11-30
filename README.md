@@ -62,7 +62,7 @@ See also: [Release Notes](release-notes.md) for the full changelog and [Transiti
 - **Multiple codes per account:** A single account may now hold multiple distribution codes and multiple energy codes.
 - **Two-stage validation:** The API returns `HTTP 202 Accepted` with a `jobID` after initial validation passes. Final validation (data quality, regulatory checks) runs asynchronously. Check status at `GET /api/jobs/{jobID}`.
 - **Extended token lifetime:** Tokens are now valid for 3,600 seconds.
-- **Interval enforcement:** Allowed upload intervals are 1 hour, 15 minutes, and 5 minutes only. The interval is assigned to a RIN on first upload and cannot change. All units in an upload must use the same interval and the same count of data points.
+- **Interval enforcement:** Allowed upload intervals are 1 hour, 30 minutes, 15 minutes, and 5 minutes only. The interval is assigned to a RIN on first upload and cannot change. All units in an upload must use the same interval and the same count of data points.
 - Updated documentation for uploading is available in [Appendix A](appendix-a.md).
 
 ## Database Structure
