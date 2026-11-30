@@ -149,7 +149,7 @@ Uploads now receive immediate feedback on basic structural validity (stage 1, sy
 
 ### IM-7 — Interval Validation Enforced
 
-Uploads are validated against the interval assigned to a RIN at first upload. Disallowed intervals (anything other than 5 minutes, 15 minutes, or 1 hour) are rejected. Cross-unit consistency within an upload is also enforced.
+Uploads are validated against the interval assigned to a RIN at first upload. Disallowed intervals (anything other than 5 minutes, 15 minutes, 30 minutes, or 1 hour) are rejected. Cross-unit consistency within an upload is also enforced.
 
 ### IM-8 — Improved Error Description
 
