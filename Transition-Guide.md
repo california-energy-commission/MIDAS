@@ -268,7 +268,7 @@ def get_valid_token():
 
 Before uploading, ensure:
 
-1. All intervals in your payload are one of: **5 minutes**, **15 minutes**, or **1 hour**.
+1. All intervals in your payload are one of: **5 minutes**, **30 minutes**, **15 minutes**, or **1 hour**.
 2. All units in the upload have the **same number of data points**.
 3. If a unit has fewer real values than required, fill missing slots with **zeros**.
 
