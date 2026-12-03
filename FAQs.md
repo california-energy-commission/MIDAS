@@ -127,7 +127,7 @@ No. The `DATA_GAP` warning is also informational. It indicates that there is a g
 
 **Q: How long are job records retained?**
 
-24 hours from the time of upload creation, after which records are automatically deleted from DynamoDB using TTL. Store the `jobID` persistently if you need it for audit or reconciliation purposes.
+7 days from the time of upload creation, after which records are automatically deleted from DynamoDB using TTL. Store the `jobID` persistently if you need it for audit or reconciliation purposes.
 
 ## System and Reliability
 
